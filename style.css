@@ -25,3 +25,43 @@ body:has(.hero) .nav{background:#000;color:#fff}body:has(.hero) .search{backgrou
 @media(max-width:600px){.section{padding:32px 0}.markets .section{padding:32px 0}.section .twocol{margin-top:32px}}
 body:has(.hero) .section{padding:72px 0}
 @media(max-width:600px){body:has(.hero) .section{padding:48px 0}}
+/* Keep the shared sections and broker listings aligned with the reference. */
+body:has(.hero) .section,.markets .section{padding:0 0 64px}
+body:has(.hero) main{padding-top:72px}
+.markets .pagehead{padding-bottom:60px}
+.markets .section{padding-top:32px}
+.broker button:first-of-type{background:#fff;color:#000}
+.brokericon{box-shadow:inset 0 0 0 5px #ffffff30}
+footer{line-height:1.5}
+footer p{color:#8c8c8c}
+@media(max-width:600px){
+ .logo b{display:inline}.logo{font-size:18px}.nav{gap:10px}.nav .search{padding:4px}.nav .offer{padding:8px}
+ .broker{min-height:0;display:flow-root;padding:18px;margin:24px 0}
+ .brokericon{width:60px;height:60px;float:left;margin:0 12px 12px 0}
+ .broker h2{padding-top:8px}.broker p{line-height:1.4}.broker button{clear:both}
+ body:has(.hero) main{padding-top:48px}
+ body:has(.hero) .section,.markets .section{padding-bottom:48px}
+}
+.marketnav{display:flex;gap:32px;overflow:auto;white-space:nowrap;margin:-48px 0 56px;font-size:14px;font-weight:600}.marketnav a:hover{color:#2962ff}.news{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;font-size:14px}.news article{border-top:1px solid #eee;padding-top:16px}.direction{color:#22ab94;font-weight:600}.overview>div>h3:not(:first-child){margin-top:28px}.overview p{font-size:12px;color:#707070}.ideaspage .pagehead{padding-left:0;padding-right:0}.markets .pagehead{padding-left:0;padding-right:0}
+@media(max-width:600px){.marketnav{margin:-24px 0 40px;gap:24px}.news{grid-template-columns:1fr;gap:12px}}
+.news article{padding:8px}
+/* Preserve the horizontal card carousel on narrow screens. */
+@media(max-width:600px){
+ body:has(.hero) .cards{overflow-x:auto}
+ body:has(.hero) .cards .idea{flex:0 0 256px;min-width:256px}
+ .brokericon{float:left;margin:0 12px 12px 0}
+ .broker button:first-of-type{background:#fff;color:#000}
+}
+@media(min-width:601px){.broker{flex-direction:row-reverse}.brokericon{margin-right:10%}}
+@media(min-width:901px){
+ .overview{grid-template-columns:2fr 1fr;gap:32px 48px}
+ .overview .biggraph .spark{height:300px}
+}
+@media(max-width:600px){
+ .overview{grid-template-columns:1fr}
+ .overview .biggraph .spark{height:240px}
+ .ideaspage .cards{gap:32px}
+ .ideaspage .idea p{font-size:14px}
+}
+.minirow>div{background:#fff;border:1px solid #ebebeb}.minirow p{font-size:11px;color:#707070;margin:16px 0 4px}.markets .minirow{margin-bottom:40px}.markets .minirow .spark{height:45px}.markets .section h3{margin-top:32px}.idea{max-width:9999px}.cardactions button{background:#fff}.tabs button:focus-visible{outline:2px solid #2962ff;outline-offset:2px}
+@media(max-width:600px){.hero h1{white-space:nowrap}.hero h1 br{display:none}.hero-box .count b:last-child{display:none}.markets .minirow{overflow-x:auto}.markets .minirow>div{min-width:150px}.ideaspage .idea{max-width:9999px}}
